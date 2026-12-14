@@ -420,11 +420,3 @@ int main()
     a1.dobavka(100);
     
 } */
-
-/*
-git add .
-git commit -m "fd"
-git push
-*/
-
-// задание 2
