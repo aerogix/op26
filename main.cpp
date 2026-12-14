@@ -428,6 +428,3 @@ git push
 */
 
 // задание 2
-
-// git pull
-// gdkmllgdgkfld
