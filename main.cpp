@@ -426,3 +426,5 @@ git add .
 git commit -m "fd"
 git push
 */
+
+// задание 2
